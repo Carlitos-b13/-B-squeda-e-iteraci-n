@@ -1,0 +1,23 @@
+LISTA ORIGINAL
+Carlos
+Estefa
+Mirtha
+Andrea
+Jeronimo
+
+MAYUSCULAS
+CARLOS
+ESTEFA
+MIRTHA
+ANDREA
+JERONIMO
+
+ORDENADOS
+Andrea
+Carlos
+Estefa
+Jeronimo
+Mirtha
+
+TOTAL
+5
